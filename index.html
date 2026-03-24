@@ -4,9 +4,24 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>To Do List</title>
+    <title>To Do List App</title>
 </head>
 <body>
-    
+    <h1>To Do App</h1>
+
+    <div calss="todo-conainer" id="todo-conatiner"></div>
+
+    <script>
+        const TODO_ITEMS = ["Wake Up", "Take Bath", "Breakfast"];
+
+        const todoContainer = document.getElementById("todo-container");
+
+        for(let i=0; i < TODO_ITEMS.length; i++) {
+            const currentItem = TODO_ITEMS[i];
+
+            todoContainer.innerHTML = todoContainer.innerHTML + `<div class="todo-item">${currentItem}</div>`;
+        }
+
+    </script>
 </body>
 </html>
